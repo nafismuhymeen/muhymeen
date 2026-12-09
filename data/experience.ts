@@ -13,25 +13,18 @@ export const experienceSection = {
 
 export const experiences: ExperienceItem[] = [
   {
-    period: "2024 — Present",
-    company: "Dhaka Studio Systems",
-    role: "Full-Stack Software Engineer",
+    period: "Jun 2025 — Present",
+    company: "Arab Interface Technology",
+    role: "Full Stack Developer · Riyadh, KSA",
     description:
-      "Architected and shipped full-stack web applications using Next.js, TypeScript, and PostgreSQL. Owned API design, database migrations, and front-end component architecture in close collaboration with product designers.",
+      "Developing end-to-end full-stack web and desktop applications using React.js, Next.js, and Express.js. Designing backend APIs, authentication, and data handling services, leading development on selected modules, and deploying and maintaining production servers.",
     current: true,
   },
   {
-    period: "2022 — 2024",
-    company: "Northbridge Digital",
-    role: "Software Developer",
+    period: "Oct 2021 — Jun 2023",
+    company: "Bespoke IT Ltd",
+    role: "Full Stack Developer · Dhaka, Bangladesh",
     description:
-      "Built backend services with Node.js, NestJS, and ASP.NET Core alongside React client dashboards. Improved query reliability, introduced automated testing pipelines, and maintained containerized deployments with Docker.",
-  },
-  {
-    period: "2021 — 2022",
-    company: "Independent Practice",
-    role: "Web Developer",
-    description:
-      "Partnered with small teams and founders to build responsive marketing sites, custom content workflows, and lightweight web tools using JavaScript, React, and MongoDB.",
+      "Developed and maintained e-commerce web applications across frontend and backend. Built admin dashboards for managing products, users, and operations, implemented RESTful APIs, and optimized application performance and reliability.",
   },
 ];
