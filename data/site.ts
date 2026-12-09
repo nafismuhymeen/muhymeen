@@ -20,7 +20,7 @@ export const siteUrl = (
 ).replace(/\/+$/, "");
 
 export const siteConfig = {
-  brand: "MUHYMEENN",
+  brand: "MUHYMEEN",
   name: "Muhymeen",
   role: "Full-Stack Developer",
   title: "Muhymeen — Full-Stack Developer in Bangladesh",
