@@ -26,7 +26,7 @@ export const siteConfig = {
   title: "Muhymeen — Full-Stack Developer in Bangladesh",
   description:
     "Personal portfolio of Muhymeen, a full-stack developer in Bangladesh focused on building thoughtful, reliable and user-centered web applications.",
-  location: "Dhaka, Bangladesh",
+  location: "Chattogram, Bangladesh",
   country: "Bangladesh",
   availability: "Available for projects",
   openStatus: "Open to opportunities",
