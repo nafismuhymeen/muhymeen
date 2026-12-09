@@ -30,11 +30,11 @@ export const siteConfig = {
   country: "Bangladesh",
   availability: "Available for projects",
   openStatus: "Open to opportunities",
-  email: "hello@nafis.dev",
+  email: "info@muhymeen.dev",
   cvUrl: "/cv.pdf",
-  cvDownloadName: "Nafis-CV.pdf",
-  githubUrl: "https://github.com/nafis",
-  linkedinUrl: "https://linkedin.com/in/nafis",
+  cvDownloadName: "Nafis-Muhymeen-Tarek-CV.pdf",
+  githubUrl: "https://github.com/nafismuhymeen",
+  linkedinUrl: "https://www.linkedin.com/in/nafis-muhymeen-tarek",
   copyright: "© 2026 Muhymeen. All rights reserved.",
 } as const;
 
@@ -94,20 +94,20 @@ export const contactContent = {
   links: [
     {
       label: "Email",
-      value: "hello@nafis.dev",
-      href: "mailto:hello@nafis.dev",
+      value: "info@muhymeen.dev",
+      href: "mailto:info@muhymeen.dev",
       external: false,
     },
     {
       label: "LinkedIn",
-      value: "linkedin.com/in/nafis",
-      href: "https://linkedin.com/in/nafis",
+      value: "linkedin.com/in/nafis-muhymeen-tarek",
+      href: "https://www.linkedin.com/in/nafis-muhymeen-tarek",
       external: true,
     },
     {
       label: "GitHub",
-      value: "github.com/nafis",
-      href: "https://github.com/nafis",
+      value: "github.com/nafismuhymeen",
+      href: "https://github.com/nafismuhymeen",
       external: true,
     },
   ] satisfies ContactLink[],
