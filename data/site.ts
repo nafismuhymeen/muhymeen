@@ -15,10 +15,17 @@ export interface PracticeDetail {
   value: string;
 }
 
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "http://localhost:3000"
+).replace(/\/+$/, "");
+
 export const siteConfig = {
   brand: "NAFIS",
   name: "Nafis",
   role: "Full-Stack Developer",
+  title: "Nafis — Full-Stack Developer in Bangladesh",
+  description:
+    "Personal portfolio of Nafis, a full-stack developer in Bangladesh focused on building thoughtful, reliable and user-centered web applications.",
   location: "Dhaka, Bangladesh",
   country: "Bangladesh",
   availability: "Available for projects",
@@ -32,20 +39,19 @@ export const siteConfig = {
 } as const;
 
 export const navLinks: NavLink[] = [
-  { label: "Work", href: "#work" },
-  { label: "About", href: "#about" },
-  { label: "Experience", href: "#experience" },
-  { label: "Contact", href: "#contact" },
+  { label: "Work", href: "/#work" },
+  { label: "About", href: "/#about" },
+  { label: "Experience", href: "/#experience" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const heroContent = {
-  eyebrowRole: "FULL-STACK DEVELOPER",
-  eyebrowLocation: "BANGLADESH",
+  h1: "Nafis — Full-Stack Developer in Bangladesh",
   headlineLines: ["Building digital", "products with", "purpose."],
   description:
     "I'm Nafis, a full-stack developer focused on building thoughtful, reliable and user-centered web applications.",
-  primaryCta: { label: "Explore my work", href: "#work" },
-  secondaryCta: { label: "Get in touch", href: "#contact" },
+  primaryCta: { label: "Explore my work", href: "/#work" },
+  secondaryCta: { label: "Get in touch", href: "/#contact" },
   scrollLabel: "Scroll to explore",
 } as const;
 

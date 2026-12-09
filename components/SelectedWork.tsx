@@ -1,16 +1,24 @@
 import Image from "next/image";
+import Link from "next/link";
 import { projects, projectsSection, type Project } from "@/data/projects";
 import { CodeIcon, NorthEastIcon } from "@/components/Icons";
 
 function ProjectLinks({ project }: { project: Project }) {
   return (
-    <div className="flex items-center gap-lg">
+    <div className="flex flex-wrap items-center gap-lg">
+      <Link
+        href={`/work/${project.slug}/`}
+        className="inline-flex items-center gap-xs py-xs font-label text-label-lg text-on-surface border-b border-primary hover:text-primary transition-colors duration-state-change ease-state-change focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+      >
+        <span>Case study</span>
+        <NorthEastIcon className="w-4 h-4" />
+      </Link>
       {project.liveUrl && (
         <a
           href={project.liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-xs py-xs font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+          className="inline-flex items-center gap-xs py-xs font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
         >
           <span>Live project</span>
           <NorthEastIcon className="w-4 h-4" />
@@ -84,7 +92,12 @@ export function SelectedWork() {
             </div>
 
             <h3 className="font-headline text-headline-md text-on-surface">
-              {featuredProject.title}
+              <Link
+                href={`/work/${featuredProject.slug}/`}
+                className="hover:text-primary transition-colors duration-state-change focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+              >
+                {featuredProject.title}
+              </Link>
             </h3>
 
             <p className="font-body text-body-md text-on-surface-variant text-pretty">
@@ -112,12 +125,19 @@ export function SelectedWork() {
           </div>
 
           <div className="flex flex-wrap items-center gap-lg pt-md border-t border-outline">
+            <Link
+              href={`/work/${featuredProject.slug}/`}
+              className="inline-flex items-center gap-xs py-xs text-on-surface border-b border-primary transition-colors duration-state-change ease-state-change hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            >
+              <span className="font-label text-label-lg">Case study</span>
+              <NorthEastIcon className="w-4 h-4" />
+            </Link>
             {featuredProject.liveUrl && (
               <a
                 href={featuredProject.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-xs py-xs text-on-surface border-b border-primary transition-colors duration-state-change ease-state-change hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                className="inline-flex items-center gap-xs py-xs text-on-surface-variant border-b border-transparent transition-colors duration-state-change ease-state-change hover:text-on-surface hover:border-outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
               >
                 <span className="font-label text-label-lg">Live project</span>
                 <NorthEastIcon className="w-4 h-4" />
@@ -163,7 +183,12 @@ export function SelectedWork() {
             <div className="flex flex-col gap-sm pt-xs">
               <div className="flex items-center justify-between gap-md">
                 <h3 className="font-headline text-headline-md text-on-surface">
-                  {project.title}
+                  <Link
+                    href={`/work/${project.slug}/`}
+                    className="hover:text-primary transition-colors duration-state-change focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                  >
+                    {project.title}
+                  </Link>
                 </h3>
                 <span className="font-label text-label-md text-on-surface-variant tabular-nums shrink-0">
                   {project.year}

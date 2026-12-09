@@ -7,19 +7,11 @@ export function Hero() {
     <section className="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl pt-xl pb-2xl md:pt-3xl md:pb-section border-b border-outline scroll-mt-20">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-lg lg:gap-xl">
         <div className="lg:col-span-11 flex flex-col gap-md md:gap-lg">
-          <div className="flex flex-wrap items-center gap-sm md:gap-md">
-            <span className="font-label text-label-md uppercase tracking-widest text-primary">
-              {heroContent.eyebrowRole}
-            </span>
-            <span className="text-outline" aria-hidden="true">
-              /
-            </span>
-            <span className="font-label text-label-md uppercase tracking-widest text-on-surface-variant">
-              {heroContent.eyebrowLocation}
-            </span>
-          </div>
+          <h1 className="font-label text-label-md uppercase tracking-widest text-primary">
+            {heroContent.h1}
+          </h1>
 
-          <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance max-w-[14ch] md:max-w-none">
+          <p className="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance max-w-[14ch] md:max-w-none">
             {heroContent.headlineLines.map((line, index) => (
               <Fragment key={line}>
                 {line}
@@ -31,7 +23,7 @@ export function Hero() {
                 )}
               </Fragment>
             ))}
-          </h1>
+          </p>
         </div>
 
         <div className="lg:col-span-6 lg:col-start-1 flex flex-col gap-lg pt-xs md:pt-sm">

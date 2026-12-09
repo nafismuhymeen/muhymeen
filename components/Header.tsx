@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { navLinks, siteConfig } from "@/data/site";
 import { CloseIcon, DownloadIcon, MenuIcon } from "@/components/Icons";
 
@@ -24,15 +25,15 @@ export function Header() {
     <header className="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline">
       <div className="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl h-16 flex items-center justify-between gap-md">
         <div className="flex items-center gap-lg">
-          <a
-            href="#top"
+          <Link
+            href="/"
             className="font-headline text-headline-sm text-on-surface tracking-tight hover:text-primary transition-colors duration-state-change ease-state-change focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
             <span>
               {siteConfig.brand}
               <span className="text-primary">.</span>
             </span>
-          </a>
+          </Link>
           <div className="hidden lg:flex items-center gap-xs pl-lg border-l border-outline">
             <span
               className="w-1.5 h-1.5 rounded-full bg-primary inline-block"
@@ -50,7 +51,7 @@ export function Header() {
               key={link.href}
               href={link.href}
               className={`font-label text-label-lg text-on-surface-variant transition-colors duration-state-change ease-state-change focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
-                link.href === "#contact"
+                link.href === "/#contact"
                   ? "hover:text-primary"
                   : "hover:text-on-surface"
               }`}
