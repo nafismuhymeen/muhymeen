@@ -20,12 +20,12 @@ export const siteUrl = (
 ).replace(/\/+$/, "");
 
 export const siteConfig = {
-  brand: "NAFIS",
-  name: "Nafis",
+  brand: "MUHYMEENN",
+  name: "Muhymeen",
   role: "Full-Stack Developer",
-  title: "Nafis — Full-Stack Developer in Bangladesh",
+  title: "Muhymeen — Full-Stack Developer in Bangladesh",
   description:
-    "Personal portfolio of Nafis, a full-stack developer in Bangladesh focused on building thoughtful, reliable and user-centered web applications.",
+    "Personal portfolio of Muhymeen, a full-stack developer in Bangladesh focused on building thoughtful, reliable and user-centered web applications.",
   location: "Dhaka, Bangladesh",
   country: "Bangladesh",
   availability: "Available for projects",
@@ -35,7 +35,7 @@ export const siteConfig = {
   cvDownloadName: "Nafis-CV.pdf",
   githubUrl: "https://github.com/nafis",
   linkedinUrl: "https://linkedin.com/in/nafis",
-  copyright: "© 2026 Nafis. All rights reserved.",
+  copyright: "© 2026 Muhymeen. All rights reserved.",
 } as const;
 
 export const navLinks: NavLink[] = [
@@ -46,10 +46,10 @@ export const navLinks: NavLink[] = [
 ];
 
 export const heroContent = {
-  h1: "Nafis — Full-Stack Developer in Bangladesh",
+  h1: "Muhymeen — Full-Stack Developer in Bangladesh",
   headlineLines: ["Building digital", "products with", "purpose."],
   description:
-    "I'm Nafis, a full-stack developer focused on building thoughtful, reliable and user-centered web applications.",
+    "I'm Muhymeen, a full-stack developer focused on building thoughtful, reliable and user-centered web applications.",
   primaryCta: { label: "Explore my work", href: "/#work" },
   secondaryCta: { label: "Get in touch", href: "/#contact" },
   scrollLabel: "Scroll to explore",
